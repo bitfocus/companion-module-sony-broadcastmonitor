@@ -1,0 +1,37 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "sony-broadcastmonitor",
+	"name": "sony-broadcastmonitor",
+	"shortname": "Broadcast Monitor",
+	"description": "Controls Sony BVM, PVM and LMD professional video monitors",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-sony-broadcastmonitor.git",
+	"bugs": "https://github.com/bitfocus/companion-module-sony-broadcastmonitor/issues",
+	"maintainers": [
+		{
+			"name": "Peter Daniel"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Sony",
+	"products": [
+		"BVM-E171",
+		"BVM-E251",
+		"BVM-X300",
+		"PVM-X550",
+		"PVM-A170",
+		"PVM-A250",
+		"LMD-A170",
+		"LMD-A220",
+		"LMD-A240"
+	],
+	"keywords": ["Monitor", "Broadcast", "SDCP"]
+}
